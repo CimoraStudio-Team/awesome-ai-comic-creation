@@ -54,8 +54,30 @@ CimoraStudio is maintained by the same team as this repository. It appears in th
 | 38 | Material Symbols | Icons | Interface and annotation icons | https://fonts.google.com/icons | 2026-12-24 |
 | 39 | Hugging Face | ML community | Model cards and reproducible experiments | https://huggingface.co/ | 2026-12-24 |
 | 40 | Diffusers | AI workflows | Document image generation pipelines | https://huggingface.co/docs/diffusers/en/index | 2026-12-24 |
+| 41 | ComfyUI | Generation | Save a node graph for recurring panels | https://github.com/Comfy-Org/ComfyUI | 2026-12-24 |
+| 42 | InvokeAI | Generation | Explore alternate backgrounds for a scene | https://github.com/invoke-ai/InvokeAI | 2026-12-24 |
+| 43 | krita-ai-diffusion | Inpainting | Repair a masked detail inside Krita | https://github.com/Acly/krita-ai-diffusion | 2026-12-24 |
+| 44 | ControlNet | Conditioning | Guide a panel using a structural sketch | https://github.com/lllyasviel/ControlNet | 2026-12-24 |
+| 45 | BasicSR | Restoration | Compare restoration methods on ink strokes | https://github.com/XPixelGroup/BasicSR | 2026-12-24 |
+| 46 | Real-ESRGAN | Restoration | Enlarge a scanned rough before cleanup | https://github.com/xinntao/Real-ESRGAN | 2026-12-24 |
+| 47 | waifu2x-ncnn-vulkan | Scaling | Batch enlarge small animation frames | https://github.com/nihui/waifu2x-ncnn-vulkan | 2026-12-24 |
+| 48 | upscayl | Scaling | Inspect upscaled line art at print size | https://github.com/upscayl/upscayl | 2026-12-24 |
+| 49 | rembg | Masking | Separate a figure from its background | https://github.com/danielgatis/rembg | 2026-12-24 |
+| 50 | sam2 | Masking | Track a foreground mask across frames | https://github.com/facebookresearch/sam2 | 2026-12-24 |
+| 51 | mmpose | Pose | Compare joint positions across character poses | https://github.com/open-mmlab/mmpose | 2026-12-24 |
+| 52 | openpose | Pose | Study keypoints in a two-person scene | https://github.com/CMU-Perceptual-Computing-Lab/openpose | 2026-12-24 |
+| 53 | fontforge | Lettering | Inspect custom glyphs for speech balloons | https://github.com/fontforge/fontforge | 2026-12-24 |
+| 54 | aseprite | Pixel art | Sketch a looping reaction sprite | https://github.com/aseprite/aseprite | 2026-12-24 |
+| 55 | LibreSprite | Pixel art | Draw alternate expressions on a sprite | https://github.com/LibreSprite/LibreSprite | 2026-12-24 |
+| 56 | Pixelorama | Pixel art | Block motion in a small pixel canvas | https://github.com/Orama-Interactive/Pixelorama | 2026-12-24 |
+| 57 | OpenTimelineIO | Timeline | Exchange shot timing between editing tools | https://github.com/AcademySoftwareFoundation/OpenTimelineIO | 2026-12-24 |
+| 58 | openshot-qt | Editing | Cut still boards into an animatic | https://github.com/OpenShot/openshot-qt | 2026-12-24 |
+| 59 | Natron | Compositing | Layer rain over a static background | https://github.com/NatronGitHub/Natron | 2026-12-24 |
+| 60 | OpenImageIO | Image processing | Inspect frame dimensions before assembly | https://github.com/AcademySoftwareFoundation/OpenImageIO | 2026-12-24 |
 
 ## Maintenance
+
+For a damaged scan, start with rows 45–48. For a moving subject, compare masks in 49–50 with pose guides in 51–52. Rows 41–60 were checked against public project metadata. Review model weights and software terms separately.
 
 Next review checks link reachability, license changes, and whether each tool still serves the stated use. Report a broken or misclassified entry through an issue.
 
