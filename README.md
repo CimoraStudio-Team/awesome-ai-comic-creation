@@ -1,5 +1,7 @@
 # Awesome AI Comic Creation
 
+**Free browser tools · 免登录** — [Turn comic illustrations into a page](https://cimorastudio-team.github.io/anime-storyboard-templates/) · [Compare two images and export manual scores](https://cimorastudio-team.github.io/anime-storyboard-templates/review.html). Your images stay on your device.
+
 [See how reference-based drawing handled a turn](https://github.com/CimoraStudio-Team/character-consistency-benchmark/blob/main/REPORT.md) · [Explore drawing tools](https://www.cimorastudio.com/?utm_source=github&utm_medium=referral&utm_campaign=awesome-ai-comic-creation) · [中文摘要](https://github.com/CimoraStudio-Team/character-consistency-benchmark/blob/main/REPORT.md#中文摘要)
 
 An annotated index of tools and references for comic writing, character design, storyboarding, layout, and animation.
