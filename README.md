@@ -1,5 +1,17 @@
 # Awesome AI Comic Creation
 
+![Scene 08 character studies](cover.jpg)
+
+## Choose a starting point
+
+- **Drawing a page** — Sketch three beats in Krita, then use the panel maker below to check if the reading order works without dialogue.
+- **Timing a scene** — Block out the shots in Storyboarder. Play them without sound and lengthen the first shot where a reader misses a prop change.
+- **Preparing references** — Keep a neutral pose next to the action pose. Compare silhouettes before checking small details.
+
+[Download the 60-row CSV](resources.csv) and filter by Category. The Checked column records the original link review. Verify current terms before publishing artwork.
+
+中文 · 下载 CSV 按类型筛选。核验日期只表示当时检查了链接。
+
 **Free browser tools · 免登录** — [Turn comic illustrations into a page](https://cimorastudio-team.github.io/anime-storyboard-templates/) · [Compare two images and export manual scores](https://cimorastudio-team.github.io/anime-storyboard-templates/review.html). Your images stay on your device.
 
 [See how reference-based drawing handled a turn](https://github.com/CimoraStudio-Team/character-consistency-benchmark/blob/main/REPORT.md) · [Explore drawing tools](https://www.cimorastudio.com/?utm_source=github&utm_medium=referral&utm_campaign=awesome-ai-comic-creation) · [中文摘要](https://github.com/CimoraStudio-Team/character-consistency-benchmark/blob/main/REPORT.md#中文摘要)
@@ -88,3 +100,5 @@ Next review checks link reachability, license changes, and whether each tool sti
 ## 中文指南
 
 按用途选工具。分镜先看第 5 项，绘制看第 2、7 项，动效看第 3、37 项，生成流程看第 40 项。第 1 项由本仓维护团队运营。日期仅代表页面核验，商用前请核对授权。
+
+[Contribute](CONTRIBUTING.md) · [Terms](LICENSE.md) · [Changes](CHANGELOG.md)
